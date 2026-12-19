@@ -24,11 +24,11 @@ This repository contains module-wise learning materials, practice codes, assignm
 
 | Module | Topics | Status |
 |:---|:---|:---:|
-| Module 01 | Introduction to API | 🔄 |
-| Module 02 | HTTP Methods | ⬜ |
-| Module 03 | Query Parameters & POST Request | ⬜ |
-| Module 04 | Practice | ⬜ |
-| Module 05 | PUT & DELETE Request | ⬜ |
+| Module 01 | Introduction to API | ✅ |
+| Module 02 | HTTP Methods | ✅ |
+| Module 03 | Query Parameters & POST Request | ✅ |
+| Module 04 | Practice | ✅ |
+| Module 05 | PUT & DELETE Request | 🔄 |
 | Module 06 | Database with SQLAlchemy | ⬜ |
 | Module 07 | Database CRUD | ⬜ |
 | Module 08 | FastAPI Assignment 01 | ⬜ |
