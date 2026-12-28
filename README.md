@@ -28,17 +28,17 @@ This repository contains module-wise learning materials, practice codes, assignm
 | Module 02 | HTTP Methods | ✅ |
 | Module 03 | Query Parameters & POST Request | ✅ |
 | Module 04 | Practice | ✅ |
-| Module 05 | PUT & DELETE Request | 🔄 |
-| Module 06 | Database with SQLAlchemy | ⬜ |
-| Module 07 | Database CRUD | ⬜ |
-| Module 08 | FastAPI Assignment 01 | ⬜ |
-| Module 09 | User Authentication with JWT | ⬜ |
-| Module 10 | Protecting Routes with User Authorization | ⬜ |
-| Module 11 | Advanced FastAPI Concepts | ⬜ |
-| Module 12 | Alembic Data Migration | ⬜ |
-| Module 13 | Testing with Pytest | ⬜ |
-| Module 14 | Practice | ⬜ |
-| Module 15 | Introduction to Docker | ⬜ |
+| Module 05 | PUT & DELETE Request | ✅ |
+| Module 06 | Database with SQLAlchemy | ✅ |
+| Module 07 | Database CRUD | ✅ |
+| Module 08 | FastAPI Assignment 01 | ✅ |
+| Module 09 | User Authentication with JWT | ✅ |
+| Module 10 | Protecting Routes with User Authorization | ✅ |
+| Module 11 | Advanced FastAPI Concepts | ✅ |
+| Module 12 | Alembic Data Migration | ✅ |
+| Module 13 | Testing with Pytest | ✅ |
+| Module 14 | Practice | ✅ |
+| Module 15 | Introduction to Docker | 🔄 |
 | Module 16 | Mid Term Exam | ⬜ |
 
 ## 📂 Repository Structure
